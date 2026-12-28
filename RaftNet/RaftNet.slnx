@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Raft.Core/Raft.Core.csproj" />
+  </Folder>
+  <Folder Name="/test/">
+    <Project Path="test/Raft.Test/Raft.Test.csproj" />
+  </Folder>
+</Solution>
